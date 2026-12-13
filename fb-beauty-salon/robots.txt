@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /scripts/
+
+Sitemap: https://fb-beauty-salon.grexa.site/sitemap.xml

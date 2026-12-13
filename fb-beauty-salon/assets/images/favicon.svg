@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FB Beauty Salon monogram">
+  <path fill="#5c173e" d="M32 2C14 2 2 14 2 32s12 30 30 30 30-12 30-30v-8C62 6 54 2 42 2Z"/>
+  <circle cx="49" cy="49" r="5" fill="#efd2de"/>
+  <text x="29" y="40" fill="#fff" font-family="Georgia, 'DejaVu Serif', serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="-1.5">FB</text>
+</svg>

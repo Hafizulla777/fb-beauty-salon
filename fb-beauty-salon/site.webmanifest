@@ -1,0 +1,27 @@
+{
+  "name": "FB Beauty Salon — SR Nagar, Ameerpet",
+  "short_name": "FB Beauty Salon",
+  "description": "Women-owned beauty parlour and hair salon in SR Nagar, Ameerpet, Hyderabad.",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff9fb",
+  "theme_color": "#5c173e",
+  "categories": ["lifestyle"],
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
